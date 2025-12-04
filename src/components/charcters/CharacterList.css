@@ -1,0 +1,12 @@
+.character-list-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.character-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}

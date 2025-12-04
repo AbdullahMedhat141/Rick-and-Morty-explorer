@@ -1,0 +1,26 @@
+.episode-list-container {
+  margin-top: 2rem;
+}
+
+.episode-list-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.episode-scroll {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scrollbar-width: thin;
+}
+
+.episode-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.episode-scroll::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 10px;
+}
