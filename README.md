@@ -1,73 +1,99 @@
-# React + TypeScript + Vite
+# 🚀 Rick & Morty Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Description
 
-Currently, two official plugins are available:
+A lightweight React + TypeScript application that allows users to browse characters from the Rick & Morty universe, search instantly by name, and view detailed information for each character using data from the public Rick & Morty API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ⭐ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Character Browser** – Explore all characters from the Rick & Morty universe
+- **Real-Time Search** – Instantly filter characters by name
+- **Character Details Page** – View detailed info including origin, species, and more
+- **Component-Based Architecture** – Clean, modular, and scalable code structure
+- **API Integration** – Live character and episode data from the Rick & Morty API
+- **Fully Typed with TypeScript** – Strong typing for safety and easier maintenance
+- **Fast Performance** – Powered by Vite for quick builds and smooth navigation
+- **Responsive Layout** – Works across desktop and mobile devices
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🧰 Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **React**
+- **TypeScript**
+- **Vite**
+- **React Router DOM**
+- **CSS (component-scoped)**
+- **Rick & Morty API**
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## ⚙️ Installation Guide
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AbdullahMedhat141/Rick-and-Morty-explorer.git
+cd rick-morty-explorer
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 2. Install dependencies
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+```bash
+npm install
+```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+### 4. Build for production
+
+```bash
+npm run build
+```
+
+### 5. Preview the production build
+
+```bash
+npm run preview
+```
+
+---
+
+## 📡 API Reference
+
+This project uses the **Rick & Morty REST API**:  
+https://rickandmortyapi.com/
+
+### Main Endpoints Used
+
+#### 🔹 Fetch all characters
+
+```
+GET https://rickandmortyapi.com/api/character
+```
+
+#### 🔹 Search characters by name
+
+```
+GET https://rickandmortyapi.com/api/character/?name=<query>
+```
+
+#### 🔹 Fetch a character by ID
+
+```
+GET https://rickandmortyapi.com/api/character/<id>
+```
+
+#### 🔹 Fetch episodes for a character
+
+Each episode URL from the character object is fetched individually:
+
+```
+GET https://rickandmortyapi.com/api/episode/<id>
 ```
